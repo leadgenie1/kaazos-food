@@ -3,25 +3,64 @@
  * Zero Bloat • Zero Emojis • Fast Loading on Low-End Devices
  */
 
-// Top 6 Curated Kaazos Signature Dishes (Strictly: Rice bowl, Salad bowl, Fruit bowl, Quesadillas, Smoothie, Pressed juice)
+// Top 8 Curated Kaazos Signature Dishes (Strictly: Rice Bowl, Burrito Wrap, Protein Bowl, Tacos, Salads, Quesadillas, Oreo Chocolate, Drinks)
 const MENU_DATA = [
   {
     id: 'signature-rice-bowl',
-    name: 'Chatpata Chicken Bowl (Regular)',
-    dishType: 'Rice bowl',
+    name: 'Rice Bowl',
+    dishType: 'Rice Bowl',
     category: 'nonveg',
     isVeg: false,
     calories: 520,
     protein: '38g',
     carbs: '64g',
     fat: '14g',
-    desc: 'Flame-grilled marinated chicken over steamed cilantro-lime rice, slow-simmered black beans, charred corn salsa, and house guacamole.',
+    desc: 'Flame-grilled marinated chicken or spiced paneer over steamed cilantro-lime rice, slow-simmered black beans, charred corn salsa, and house guacamole.',
     image: 'assets/images/chatpata-chicken-bowl-regular.jpg'
   },
   {
-    id: 'signature-salad-bowl',
-    name: 'Fajita Veg Bowl (Regular)',
-    dishType: 'Salad bowl',
+    id: 'signature-burrito-wrap',
+    name: 'Burrito Wrap',
+    dishType: 'Burrito Wrap',
+    category: 'nonveg',
+    isVeg: false,
+    calories: 560,
+    protein: '34g',
+    carbs: '62g',
+    fat: '18g',
+    desc: 'Warm toasted 10" flour tortilla hand-rolled with cilantro-lime rice, smoky chipotle protein, spiced black beans, crisp lettuce, and house salsas.',
+    image: 'assets/images/chipotle-chicken-burrito-wrap.jpg'
+  },
+  {
+    id: 'signature-protein-bowl',
+    name: 'Protein Bowl',
+    dishType: 'Protein Bowl',
+    category: 'nonveg',
+    isVeg: false,
+    calories: 590,
+    protein: '55g',
+    carbs: '42g',
+    fat: '16g',
+    desc: 'Double-portion flame-grilled lean chicken breast with spiced black beans, sautéed fajita veggies, fresh pico de gallo, and clean macro balance.',
+    image: 'assets/images/crispy-chicken-bowl-regular.jpg'
+  },
+  {
+    id: 'signature-tacos',
+    name: 'Tacos',
+    dishType: 'Tacos',
+    category: 'nonveg',
+    isVeg: false,
+    calories: 380,
+    protein: '22g',
+    carbs: '38g',
+    fat: '14g',
+    desc: 'Golden crispy street-style taco shells generously loaded with smoky chipotle fillings, melted cheese, fresh pico de gallo, and tangy crema.',
+    image: 'assets/images/chicken-loaded-nachos.jpg'
+  },
+  {
+    id: 'signature-salads',
+    name: 'Salads',
+    dishType: 'Salads',
     category: 'veg',
     isVeg: true,
     calories: 340,
@@ -32,21 +71,8 @@ const MENU_DATA = [
     image: 'assets/images/fajita-veg-bowl-regular.jpg'
   },
   {
-    id: 'signature-fruit-bowl',
-    name: 'Apple & Banana Breakfast Oatmeal',
-    dishType: 'Fruit bowl',
-    category: 'veg',
-    isVeg: true,
-    calories: 310,
-    protein: '9g',
-    carbs: '54g',
-    fat: '7g',
-    desc: 'Crisp fresh apple slices and ripe bananas paired with roasted pumpkin seeds, chia seeds, and slow-rolled toasted oats over a chilled grain base.',
-    image: 'assets/images/morning-breakfast-apple-banana-oatmeal.jpg'
-  },
-  {
     id: 'signature-quesadillas',
-    name: 'Desi Mex Chicken Quesadilla',
+    name: 'Quesadillas',
     dishType: 'Quesadillas',
     category: 'nonveg',
     isVeg: false,
@@ -54,33 +80,33 @@ const MENU_DATA = [
     protein: '28g',
     carbs: '46g',
     fat: '22g',
-    desc: 'Crisp griddled flour tortilla stuffed with spiced chicken, melted Monterey Jack & cheddar cheese blend, and paired with house dips.',
+    desc: 'Crisp griddled flour tortilla stuffed with spiced fillings, melted Monterey Jack & cheddar cheese blend, and paired with house dips.',
     image: 'assets/images/desi-mex-chicken-quesadilla.jpg'
   },
   {
-    id: 'signature-smoothie',
-    name: 'Berry Boost Smoothie',
-    dishType: 'Smoothie',
+    id: 'signature-oreo-chocolate',
+    name: 'Oreo Chocolate',
+    dishType: 'Oreo Chocolate',
     category: 'veg',
     isVeg: true,
-    calories: 230,
+    calories: 420,
     protein: '7g',
-    carbs: '42g',
-    fat: '3g',
-    desc: 'Wild berries blended slow with chilled milk and whole natural fruit. Velvety, antioxidant-rich, and crafted with zero refined sugars.',
-    image: 'assets/images/berry-boost-smoothie.jpg'
+    carbs: '58g',
+    fat: '18g',
+    desc: 'Warm toasted dessert chocodilla layered with crushed Oreo cookies and rich melted dark chocolate — crisp outside, gooey inside.',
+    image: 'assets/images/oreo-chocodilla.jpg'
   },
   {
-    id: 'signature-pressed-juice',
-    name: 'Fresh Lemonade Cooler',
-    dishType: 'Pressed juice',
+    id: 'signature-drinks',
+    name: 'Drinks',
+    dishType: 'Drinks',
     category: 'veg',
     isVeg: true,
-    calories: 120,
+    calories: 140,
     protein: '2g',
-    carbs: '26g',
+    carbs: '28g',
     fat: '0.5g',
-    desc: '100% pure freshly squeezed lemon juice infused with crushed garden mint leaves and Persian lime. Zero preservatives or added sugar.',
+    desc: 'Freshly squeezed lemonade coolers, chilled lemon iced teas, and craft fruit smoothies made fresh daily with zero preservatives.',
     image: 'assets/images/fresh-lemonade-cooler.jpg'
   }
 ];
@@ -355,6 +381,7 @@ function initAll() {
   scheduleIdle(() => {
     initMenu();
     initDeconstructedSalad();
+    initCorporateOrdersForm();
   });
 
   // Phase 3: Below-the-fold secondary widgets (deferred idle priority)
@@ -727,9 +754,9 @@ function initStuffdNutritionCalculator() {
     if (e.key === 'Escape') closeModal();
   });
 
-  // Tab switching
+  // Tab switching (click + keyboard Enter/Space)
   tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
+    const activateTab = () => {
       tabs.forEach(t => {
         t.classList.remove('active');
         t.setAttribute('aria-selected', 'false');
@@ -738,6 +765,13 @@ function initStuffdNutritionCalculator() {
       tab.setAttribute('aria-selected', 'true');
       const catKey = tab.getAttribute('data-tab');
       renderTable(catKey);
+    };
+    tab.addEventListener('click', activateTab);
+    tab.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        activateTab();
+      }
     });
   });
 
@@ -983,27 +1017,27 @@ function initDeconstructedSalad() {
   // Packed offsets inside bowl cavity (assembled state)
   const packed = {
     stackY: 0,
-    herbs:   { y: 49, x: 0, rot: 0, scale: 0.92 },
-    cheese:  { y: 47, x: 0, rot: 0, scale: 0.92 },
-    paneer:  { y: 39, x: 0, rot: 0, scale: 0.93 },
-    beans:   { y: 30, x: 0, rot: 0, scale: 0.94 },
-    corn:    { y: 23.5, x: 0, rot: 0, scale: 0.95 },
-    cuke:    { y: 17, x: 0, rot: 0, scale: 0.96 },
-    tomato:  { y: 11, x: 0, rot: 0, scale: 0.97 },
-    lettuce: { y: 2,  x: 0, rot: 0, scale: 0.98 },
+    herbs: { y: 49, x: 0, rot: 0, scale: 0.92 },
+    cheese: { y: 47, x: 0, rot: 0, scale: 0.92 },
+    paneer: { y: 39, x: 0, rot: 0, scale: 0.93 },
+    beans: { y: 30, x: 0, rot: 0, scale: 0.94 },
+    corn: { y: 23.5, x: 0, rot: 0, scale: 0.95 },
+    cuke: { y: 17, x: 0, rot: 0, scale: 0.96 },
+    tomato: { y: 11, x: 0, rot: 0, scale: 0.97 },
+    lettuce: { y: 2, x: 0, rot: 0, scale: 0.98 },
   };
 
   // Exploded offsets at maximum separation (original photograph perspective)
   const exploded = {
     stackY: 0,
-    herbs:   { y: -4,   x: 0,  rot: 0.5,  scale: 1.02 },
-    cheese:  { y: -2,   x: 3,  rot: 1.0,  scale: 1.01 },
-    paneer:  { y: -0.5, x: -4, rot: -1.2, scale: 1.01 },
-    beans:   { y: 0.5,  x: 3,  rot: 1.0,  scale: 1.0 },
-    corn:    { y: 1.2,  x: -2, rot: -0.8, scale: 1.0 },
-    cuke:    { y: 1.8,  x: 3,  rot: 1.2,  scale: 1.0 },
-    tomato:  { y: 2.2,  x: -3, rot: -1.0, scale: 1.0 },
-    lettuce: { y: 2.5,  x: 1,  rot: 0.5,  scale: 1.0 },
+    herbs: { y: -4, x: 0, rot: 0.5, scale: 1.02 },
+    cheese: { y: -2, x: 3, rot: 1.0, scale: 1.01 },
+    paneer: { y: -0.5, x: -4, rot: -1.2, scale: 1.01 },
+    beans: { y: 0.5, x: 3, rot: 1.0, scale: 1.0 },
+    corn: { y: 1.2, x: -2, rot: -0.8, scale: 1.0 },
+    cuke: { y: 1.8, x: 3, rot: 1.2, scale: 1.0 },
+    tomato: { y: 2.2, x: -3, rot: -1.0, scale: 1.0 },
+    lettuce: { y: 2.5, x: 1, rot: 0.5, scale: 1.0 },
   };
 
   const hasGSAP = (typeof window.gsap !== 'undefined') && (typeof window.ScrollTrigger !== 'undefined');
@@ -1021,14 +1055,14 @@ function initDeconstructedSalad() {
     if (layerCheeseHerbs) {
       window.gsap.set(layerCheeseHerbs, { yPercent: packed.herbs.y, x: packed.herbs.x, rotation: packed.herbs.rot, scale: packed.herbs.scale });
     }
-    window.gsap.set(layerPaneer,   { yPercent: packed.paneer.y,  x: packed.paneer.x,  rotation: packed.paneer.rot,  scale: packed.paneer.scale });
-    window.gsap.set(layerBeans,    { yPercent: packed.beans.y,   x: packed.beans.x,   rotation: packed.beans.rot,   scale: packed.beans.scale });
-    window.gsap.set(layerCornVeg,  { yPercent: packed.corn.y,    x: packed.corn.x,    rotation: packed.corn.rot,    scale: packed.corn.scale });
-    window.gsap.set(layerCucumber, { yPercent: packed.cuke.y,    x: packed.cuke.x,    rotation: packed.cuke.rot,    scale: packed.cuke.scale });
-    window.gsap.set(layerTomatoes, { yPercent: packed.tomato.y,  x: packed.tomato.x,  rotation: packed.tomato.rot,  scale: packed.tomato.scale });
-    window.gsap.set(layerLettuce,  { yPercent: packed.lettuce.y, x: packed.lettuce.x, rotation: packed.lettuce.rot, scale: packed.lettuce.scale });
-    window.gsap.set(stack,         { yPercent: packed.stackY });
-    window.gsap.set(callouts,      { opacity: 0, pointerEvents: 'none' });
+    window.gsap.set(layerPaneer, { yPercent: packed.paneer.y, x: packed.paneer.x, rotation: packed.paneer.rot, scale: packed.paneer.scale });
+    window.gsap.set(layerBeans, { yPercent: packed.beans.y, x: packed.beans.x, rotation: packed.beans.rot, scale: packed.beans.scale });
+    window.gsap.set(layerCornVeg, { yPercent: packed.corn.y, x: packed.corn.x, rotation: packed.corn.rot, scale: packed.corn.scale });
+    window.gsap.set(layerCucumber, { yPercent: packed.cuke.y, x: packed.cuke.x, rotation: packed.cuke.rot, scale: packed.cuke.scale });
+    window.gsap.set(layerTomatoes, { yPercent: packed.tomato.y, x: packed.tomato.x, rotation: packed.tomato.rot, scale: packed.tomato.scale });
+    window.gsap.set(layerLettuce, { yPercent: packed.lettuce.y, x: packed.lettuce.x, rotation: packed.lettuce.rot, scale: packed.lettuce.scale });
+    window.gsap.set(stack, { yPercent: packed.stackY });
+    window.gsap.set(callouts, { opacity: 0, pointerEvents: 'none' });
 
     // Pinned continuous scrub timeline matching requirements
     const isMobile = window.innerWidth <= 720;
@@ -1050,9 +1084,9 @@ function initDeconstructedSalad() {
 
     // One-Way Scroll Explode: Deconstructs into mid-air layers and STAYS exploded
     // (User does NOT want it to put back in the bowl when scrolling forward)
-    tl.to(stack,         { yPercent: exploded.stackY, ease: 'power1.out', duration: 1.0 }, 0);
+    tl.to(stack, { yPercent: exploded.stackY, ease: 'power1.out', duration: 1.0 }, 0);
     if (layerHerbs) {
-      tl.to(layerHerbs,  { yPercent: exploded.herbs.y,  x: exploded.herbs.x,  rotation: exploded.herbs.rot,  scale: exploded.herbs.scale,  ease: 'power1.out', duration: 1.0 }, 0);
+      tl.to(layerHerbs, { yPercent: exploded.herbs.y, x: exploded.herbs.x, rotation: exploded.herbs.rot, scale: exploded.herbs.scale, ease: 'power1.out', duration: 1.0 }, 0);
     }
     if (layerCheese) {
       tl.to(layerCheese, { yPercent: exploded.cheese.y, x: exploded.cheese.x, rotation: exploded.cheese.rot, scale: exploded.cheese.scale, ease: 'power1.out', duration: 1.0 }, 0);
@@ -1060,13 +1094,13 @@ function initDeconstructedSalad() {
     if (layerCheeseHerbs) {
       tl.to(layerCheeseHerbs, { yPercent: exploded.herbs.y, x: exploded.herbs.x, rotation: exploded.herbs.rot, scale: exploded.herbs.scale, ease: 'power1.out', duration: 1.0 }, 0);
     }
-    tl.to(layerPaneer,   { yPercent: exploded.paneer.y,  x: exploded.paneer.x,  rotation: exploded.paneer.rot,  scale: exploded.paneer.scale,  ease: 'power1.out', duration: 1.0 }, 0)
-      .to(layerBeans,    { yPercent: exploded.beans.y,   x: exploded.beans.x,   rotation: exploded.beans.rot,   scale: exploded.beans.scale,   ease: 'power1.out', duration: 1.0 }, 0)
-      .to(layerCornVeg,  { yPercent: exploded.corn.y,    x: exploded.corn.x,    rotation: exploded.corn.rot,    scale: exploded.corn.scale,    ease: 'power1.out', duration: 1.0 }, 0)
-      .to(layerCucumber, { yPercent: exploded.cuke.y,    x: exploded.cuke.x,    rotation: exploded.cuke.rot,    scale: exploded.cuke.scale,    ease: 'power1.out', duration: 1.0 }, 0)
-      .to(layerTomatoes, { yPercent: exploded.tomato.y,  x: exploded.tomato.x,  rotation: exploded.tomato.rot,  scale: exploded.tomato.scale,  ease: 'power1.out', duration: 1.0 }, 0)
-      .to(layerLettuce,  { yPercent: exploded.lettuce.y, x: exploded.lettuce.x, rotation: exploded.lettuce.rot, scale: exploded.lettuce.scale, ease: 'power1.out', duration: 1.0 }, 0)
-      .to(callouts,      { opacity: 1, pointerEvents: 'auto', stagger: 0.04, ease: 'power1.out', duration: 0.5 }, 0.5);
+    tl.to(layerPaneer, { yPercent: exploded.paneer.y, x: exploded.paneer.x, rotation: exploded.paneer.rot, scale: exploded.paneer.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(layerBeans, { yPercent: exploded.beans.y, x: exploded.beans.x, rotation: exploded.beans.rot, scale: exploded.beans.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(layerCornVeg, { yPercent: exploded.corn.y, x: exploded.corn.x, rotation: exploded.corn.rot, scale: exploded.corn.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(layerCucumber, { yPercent: exploded.cuke.y, x: exploded.cuke.x, rotation: exploded.cuke.rot, scale: exploded.cuke.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(layerTomatoes, { yPercent: exploded.tomato.y, x: exploded.tomato.x, rotation: exploded.tomato.rot, scale: exploded.tomato.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(layerLettuce, { yPercent: exploded.lettuce.y, x: exploded.lettuce.x, rotation: exploded.lettuce.rot, scale: exploded.lettuce.scale, ease: 'power1.out', duration: 1.0 }, 0)
+      .to(callouts, { opacity: 1, pointerEvents: 'auto', stagger: 0.04, ease: 'power1.out', duration: 0.5 }, 0.5);
 
     // Refresh ScrollTrigger when images load to ensure precise pixel measurements
     window.addEventListener('load', () => {
@@ -1106,15 +1140,15 @@ function initDeconstructedSalad() {
         el.style.transform = `translate3d(${x}px, ${y}%, 0) rotate(${r}deg) scale(${s})`;
       }
 
-      setLayer(layerHerbs,       packed.herbs,   exploded.herbs);
-      setLayer(layerCheese,      packed.cheese,  exploded.cheese);
-      setLayer(layerCheeseHerbs, packed.herbs,   exploded.herbs);
-      setLayer(layerPaneer,      packed.paneer,  exploded.paneer);
-      setLayer(layerBeans,       packed.beans,   exploded.beans);
-      setLayer(layerCornVeg,     packed.corn,    exploded.corn);
-      setLayer(layerCucumber,    packed.cuke,    exploded.cuke);
-      setLayer(layerTomatoes,    packed.tomato,  exploded.tomato);
-      setLayer(layerLettuce,     packed.lettuce, exploded.lettuce);
+      setLayer(layerHerbs, packed.herbs, exploded.herbs);
+      setLayer(layerCheese, packed.cheese, exploded.cheese);
+      setLayer(layerCheeseHerbs, packed.herbs, exploded.herbs);
+      setLayer(layerPaneer, packed.paneer, exploded.paneer);
+      setLayer(layerBeans, packed.beans, exploded.beans);
+      setLayer(layerCornVeg, packed.corn, exploded.corn);
+      setLayer(layerCucumber, packed.cuke, exploded.cuke);
+      setLayer(layerTomatoes, packed.tomato, exploded.tomato);
+      setLayer(layerLettuce, packed.lettuce, exploded.lettuce);
 
       callouts.forEach(c => {
         const op = Math.max(0, Math.min(1, (e - 0.25) / 0.45));
@@ -2148,5 +2182,294 @@ if (document.readyState === 'loading') {
 } else {
   initInstoreMenuTabs();
 }
+
+/* ==========================================================================
+   CORPORATE ORDERS & EVENTS FORM (Accessible Validation + WhatsApp Dispatch)
+   ========================================================================== */
+function initCorporateOrdersForm() {
+  const form = document.getElementById('corporateOrdersForm');
+  if (!form || form.dataset.initialized === 'true') return;
+  form.dataset.initialized = 'true';
+
+  const dateInput = document.getElementById('corpDate');
+  if (dateInput) {
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    dateInput.min = `${yyyy}-${mm}-${dd}`;
+  }
+
+  const supportsUserInvalid = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('selector(:user-invalid)');
+  const dirtyState = new WeakMap();
+  const controls = Array.from(form.querySelectorAll('input:not([type="radio"]):not([type="checkbox"]), select, textarea'));
+
+  // Polite live region for field-level validation announcements
+  const announcer = document.createElement('div');
+  announcer.setAttribute('aria-live', 'polite');
+  announcer.className = 'visually-hidden';
+  document.body.appendChild(announcer);
+  let announceTimer = null;
+
+  const linkError = (el, shown) => {
+    const errorId = el.dataset.error;
+    if (!errorId) return;
+    const ids = (el.getAttribute('aria-describedby') || '')
+      .split(/\s+/)
+      .filter((id) => id && id !== errorId);
+    if (shown) ids.push(errorId);
+    if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+    else el.removeAttribute('aria-describedby');
+  };
+
+  const syncControlState = (el, { forceShow = false, announce = false } = {}) => {
+    if (!el || !el.validity) return;
+    const isValid = el.validity.valid;
+    const shouldShowInvalid = !isValid && (forceShow || (supportsUserInvalid ? el.matches(':user-invalid') : !!dirtyState.get(el)?.hasBlurred));
+
+    if (!supportsUserInvalid || forceShow) {
+      el.classList.toggle('user-invalid-fallback', shouldShowInvalid);
+    } else if (isValid) {
+      el.classList.remove('user-invalid-fallback');
+    }
+
+    el.setAttribute('aria-invalid', shouldShowInvalid ? 'true' : 'false');
+    linkError(el, shouldShowInvalid);
+
+    if (shouldShowInvalid && announce && el.dataset.error) {
+      const errorEl = document.getElementById(el.dataset.error);
+      if (errorEl) {
+        clearTimeout(announceTimer);
+        announcer.textContent = '';
+        announceTimer = setTimeout(() => {
+          announcer.textContent = errorEl.textContent.trim();
+        }, 250);
+      }
+    }
+  };
+
+  controls.forEach((el) => {
+    el.setAttribute('aria-invalid', 'false');
+
+    el.addEventListener('blur', () => {
+      const state = dirtyState.get(el) || { hasInteracted: false, hasBlurred: false };
+      state.hasBlurred = true;
+      dirtyState.set(el, state);
+      if (state.hasInteracted || el.value.trim() !== '') {
+        syncControlState(el, { forceShow: !el.validity.valid, announce: true });
+      }
+    });
+
+    el.addEventListener('input', () => {
+      const state = dirtyState.get(el) || { hasInteracted: false, hasBlurred: false };
+      state.hasInteracted = true;
+      dirtyState.set(el, state);
+      if (el.getAttribute('aria-invalid') === 'true' || el.classList.contains('user-invalid-fallback')) {
+        syncControlState(el, { forceShow: !el.validity.valid });
+      }
+    });
+
+    el.addEventListener('change', () => {
+      const state = dirtyState.get(el) || { hasInteracted: true, hasBlurred: true };
+      state.hasInteracted = true;
+      state.hasBlurred = true;
+      dirtyState.set(el, state);
+      syncControlState(el, { forceShow: !el.validity.valid, announce: true });
+    });
+  });
+
+  const successBox = document.getElementById('corporateSuccessMessage');
+  const waDirectLink = document.getElementById('corporateWaDirectLink');
+  const copyBtn = document.getElementById('corporateCopyBtn');
+  const deckStage = document.getElementById('corpDeckStage');
+  const deckCards = Array.from(document.querySelectorAll('#corpDeckStage .corp-deck-card'));
+  const guestInput = document.getElementById('corpGuests');
+  const companyInput = document.getElementById('corpCompany');
+  const presetBtns = Array.from(document.querySelectorAll('.corp-preset-btn'));
+  const submitLabel = document.getElementById('corpSubmitLabel');
+  const submitBtn = document.getElementById('corpSubmitBtn');
+  const prepMeter = document.getElementById('corpPrepMeter');
+  const prepStatus = document.getElementById('corpPrepStatus');
+  const prepCount = document.getElementById('corpPrepCount');
+  const segBars = Array.from(document.querySelectorAll('#corpSegBar .corp-seg'));
+  const requiredFields = controls.filter((el) => el.required);
+  let activeCardIdx = 0;
+  let prevValidCount = -1;
+  let lastSummaryText = '';
+
+  const renderDeck = (nextIdx, animateExit = false) => {
+    if (!deckCards.length) return;
+    const totalCards = deckCards.length;
+    const prevIdx = activeCardIdx;
+    activeCardIdx = ((nextIdx % totalCards) + totalCards) % totalCards;
+
+    deckCards.forEach((card, idx) => {
+      card.classList.remove('pos-0', 'pos-1', 'pos-2', 'pos-exit');
+      if (animateExit && idx === prevIdx && prevIdx !== activeCardIdx) {
+        card.classList.add('pos-exit');
+        setTimeout(() => card.classList.remove('pos-exit'), 460);
+        return;
+      }
+      const offset = (idx - activeCardIdx + totalCards) % totalCards;
+      if (offset === 0) card.classList.add('pos-0');
+      else if (offset === 1) card.classList.add('pos-1');
+      else if (offset === 2) card.classList.add('pos-2');
+    });
+  };
+
+  if (deckStage) {
+    deckStage.addEventListener('click', () => {
+      renderDeck(activeCardIdx + 1, true);
+    });
+  }
+
+  const updateFormProgress = () => {
+    let validCount = 0;
+    requiredFields.forEach((el) => {
+      const isFilledValid = el.value.trim() !== '' && el.validity.valid;
+      if (isFilledValid) validCount += 1;
+      const fieldWrap = el.closest('.corporate-field');
+      if (fieldWrap) fieldWrap.classList.toggle('is-filled', isFilledValid);
+    });
+
+    const total = requiredFields.length || 6;
+    const isAllReady = validCount === total;
+
+    if (prevValidCount !== -1 && validCount > prevValidCount) {
+      renderDeck(activeCardIdx + 1, true);
+    }
+    prevValidCount = validCount;
+
+    segBars.forEach((seg) => {
+      const n = parseInt(seg.dataset.seg || '0', 10);
+      seg.classList.toggle('is-filled', validCount >= n);
+      seg.classList.toggle('is-next', !isAllReady && n === validCount + 1);
+    });
+
+    if (prepCount) {
+      const nextCountText = isAllReady ? 'Feast Ready' : `${validCount} / ${total} ready`;
+      if (prepCount.textContent !== nextCountText) {
+        prepCount.textContent = nextCountText;
+        prepCount.classList.remove('is-popping');
+        void prepCount.offsetWidth;
+        prepCount.classList.add('is-popping');
+        setTimeout(() => prepCount.classList.remove('is-popping'), 280);
+      }
+    }
+    if (prepMeter) prepMeter.classList.toggle('is-ready', isAllReady);
+    if (submitBtn) submitBtn.classList.toggle('is-ready', isAllReady);
+
+    if (prepStatus) {
+      let nextStatus = 'Order ready to send!';
+      if (validCount <= 1) nextStatus = 'Warming up the grill...';
+      else if (validCount <= 3) nextStatus = 'Prepping your event menu...';
+      else if (validCount < total) nextStatus = 'Almost ready to fire...';
+
+      if (prepStatus.textContent !== nextStatus) {
+        prepStatus.textContent = nextStatus;
+        prepStatus.classList.remove('is-swapping');
+        void prepStatus.offsetWidth;
+        prepStatus.classList.add('is-swapping');
+      }
+    }
+  };
+
+  presetBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.guests || '50';
+      if (guestInput) {
+        guestInput.value = val;
+        syncControlState(guestInput, { forceShow: false });
+      }
+      presetBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderDeck(activeCardIdx + 1, true);
+      updateFormProgress();
+    });
+  });
+
+  controls.forEach((el) => {
+    el.addEventListener('input', () => {
+      if (el === guestInput) {
+        const val = guestInput.value.trim();
+        presetBtns.forEach((b) => b.classList.toggle('is-active', b.dataset.guests === val));
+      }
+      updateFormProgress();
+    });
+    el.addEventListener('change', () => {
+      updateFormProgress();
+    });
+  });
+
+  renderDeck(0, false);
+  updateFormProgress();
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      if (!lastSummaryText) return;
+      try {
+        await navigator.clipboard.writeText(lastSummaryText);
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = orig; }, 2000);
+      } catch {
+        copyBtn.textContent = 'Use WhatsApp Link';
+      }
+    });
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    let firstInvalid = null;
+    controls.forEach((el) => {
+      dirtyState.set(el, { hasInteracted: true, hasBlurred: true });
+      if (!el.validity.valid) {
+        syncControlState(el, { forceShow: true });
+        if (!firstInvalid) firstInvalid = el;
+      } else {
+        syncControlState(el, { forceShow: false });
+      }
+    });
+
+    if (firstInvalid) {
+      firstInvalid.focus();
+      firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    const formData = new FormData(form);
+    const contactName = (formData.get('contact_name') || '').toString().trim();
+    const companyName = (formData.get('company_name') || '').toString().trim();
+    const phone = (formData.get('phone') || '').toString().trim();
+    const email = (formData.get('email') || '').toString().trim();
+    const eventDate = (formData.get('event_date') || '').toString().trim();
+    const guestCount = (formData.get('guest_count') || '').toString().trim();
+    const notes = (formData.get('notes') || '').toString().trim();
+
+    lastSummaryText =
+      `*Corporate Event Inquiry - Kaazos Kitchen*\n` +
+      `• Name: ${contactName}\n` +
+      `• Company: ${companyName}\n` +
+      `• Phone: ${phone}\n` +
+      (email ? `• Email: ${email}\n` : '') +
+      `• Event Date: ${eventDate}\n` +
+      `• Guests: ${guestCount}\n` +
+      (notes ? `• Details: ${notes}\n` : '') +
+      `\nSent via kaazosfood.com`;
+
+    const waUrl = `https://wa.me/916360699336?text=${encodeURIComponent(lastSummaryText)}`;
+
+    if (waDirectLink) waDirectLink.href = waUrl;
+    if (successBox) {
+      successBox.hidden = false;
+      successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    setTimeout(() => {
+      window.open(waUrl, '_blank', 'noopener');
+    }, 600);
+  });
+}
+
 
 
